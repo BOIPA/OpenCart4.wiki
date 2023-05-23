@@ -5,7 +5,7 @@ You will need:
 
 * OpenCart version 4.x
 
-* BOIPA payment plugin for OpenCart
+* BOIPA payment plugin for OpenCart 4
 
 * OpenCart administrator login details.
 
