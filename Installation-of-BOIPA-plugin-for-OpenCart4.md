@@ -1,5 +1,7 @@
 ## Introduction
-This manual is for the installation, configuration and the use of the payment module for Opencart 3.x and BOIPA Payments. Before installing ensure you have the required details for setup. You will need:
+This manual is for the installation, configuration and the use of the payment module for Opencart 4.x and BOIPA Payments. 
+Before installing ensure you have the required details for setup. 
+You will need:
 
 * OpenCart version 4.x
 
